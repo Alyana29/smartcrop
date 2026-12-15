@@ -1,0 +1,20 @@
+name: smartcrop
+description: Offline on-device plant disease classification.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: any
+  image: any
+  tflite_flutter: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model.tflite
+    - assets/labels.txt

@@ -20,6 +20,7 @@ jobs:
           flutter create --platforms=android --project-name smartcrop .
           rm -rf test
           sed -i 's/minSdk = flutter.minSdkVersion/minSdk = 26/' android/app/build.gradle.kts
+          echo 'kotlin.jvm.target.validation.mode=warning' >> android/gradle.properties
       - run: flutter pub get
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
